@@ -1,0 +1,55 @@
+body {
+    background-color: #ced4d8;
+}
+h1 {
+    color: #ac6ac7;
+    border: 10px solid blue;
+    outline: 10px solid green;
+}
+h2 {
+    color: rgb(255, 165, 0);
+}
+li {
+    color: blue;
+}
+p {
+    background-color: gold;
+}
+.first {
+    background-color: #FFF;
+}
+#important {
+    border: 3px dashed #0000ff;
+}
+div p {
+    font-size: 30px;
+}
+input[type="email"] {
+    background-color: #808080;
+}
+#important::first-letter {
+    color: lime;
+    font-size: 90px;
+}
+h1:hover {
+    color: navy;
+}
+div:nth-child(5) p {
+    background-color: hotpink;
+}
+a:visited {
+    color: silver;
+}
+div:nth-child(5) p:last-child {
+    border: 7px solid rgb(255, 255, 255);
+}
+div:nth-child(5) em {
+    color: seashell;
+    font-size: 25px;
+}
+li input[type="checkbox"]:checked {
+    margin-left: 40px;
+}
+label {
+    text-transform: lowercase;
+}
